@@ -311,3 +311,15 @@ button:hover {
         z-index: 6;
     }
 }
+@media screen and (max-width: 480px) {
+    .envelope-wrapper {
+        padding-top: 220px;
+        padding-bottom: 60px;
+    }
+
+    .envelope.open .letter {
+        transform: translateY(-90px);
+        max-height: 60svh;
+        overflow-y: auto;
+    }
+}
