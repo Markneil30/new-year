@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our New Year 2027 ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <main class="container">
+
+        <!-- Welcome Screen -->
+        <section id="welcome" class="content">
+            <p class="tagline">A NEW CHAPTER BEGINS</p>
+            <h1>Happy New Year</h1>
+            <h2 class="year">2027</h2>
+
+            <p class="subtitle">
+                Another year, another beautiful chapter
+                with you. ❤️
+            </p>
+
+            <label for="monthsary">Our Special Monthsary Date</label>
+            <input type="date" id="monthsary">
+
+            <button id="surpriseBtn">Open My Surprise ✨</button>
+        </section>
+
+        <!-- Surprise Screen -->
+        <section id="surprise" class="content hidden">
+
+            <p class="tagline">A SPECIAL CELEBRATION</p>
+            <h1>Happy 2027! ❤️</h1>
+
+            <h2 class="year">✨ 2027 ✨</h2>
+
+            <p id="dateText"></p>
+            <p id="counterText"></p>
+
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope">
+
+                    <div class="letter">
+                        <h3>To My Favorite Person ❤️</h3>
+
+                        <p>
+                            Happy New Year, Love!
+                            <br><br>
+                            Thank you for being part of my life.
+                            Another year means another opportunity
+                            to create beautiful memories together.
+                            <br><br>
+                            I hope this year brings us more
+                            happiness, understanding, laughter,
+                            and unforgettable moments.
+                            <br><br>
+                            Here's to more monthsaries and
+                            more chapters of our story.
+                            <br><br>
+                            I love you! ❤️
+                        </p>
+
+                        <h4>Forever yours. 💌</h4>
+                    </div>
+
+                    <div class="envelope-front">
+                        <span>❤️</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <p class="hint" id="hint">
+                Tap the envelope to open your letter 💌
+            </p>
+
+            <button id="replayBtn">Replay ↻</button>
+
+        </section>
+
+    </main>
+
+    <script src="js/fireworks.js"></script>
+    <script src="js/envelope.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
