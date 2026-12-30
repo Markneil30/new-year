@@ -205,3 +205,59 @@ button:hover {
         font-size: 52px;
     }
 }
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+    .container {
+        min-height: 100svh;
+        padding: 20px 15px;
+    }
+
+    .content {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: clamp(28px, 8vw, 38px);
+    }
+
+    .year {
+        font-size: clamp(45px, 13vw, 60px);
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .envelope-wrapper {
+        padding-top: 50px;
+    }
+
+    .envelope {
+        width: 240px;
+        height: 160px;
+    }
+
+    .envelope::before {
+        border-left-width: 120px;
+        border-right-width: 120px;
+        border-top-width: 85px;
+    }
+
+    .letter {
+        width: 210px;
+        left: 15px;
+        font-size: 12px;
+    }
+
+    button {
+        padding: 13px 22px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    .envelope {
+        transform: scale(.9);
+    }
+}
