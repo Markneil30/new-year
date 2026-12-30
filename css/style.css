@@ -261,3 +261,53 @@ button:hover {
         transform: scale(.9);
     }
 }
+@media screen and (max-width: 480px) {
+    .container {
+        min-height: 100svh;
+        padding: 20px 15px;
+    }
+
+    .content {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .year {
+        font-size: 52px;
+    }
+
+    .envelope-wrapper {
+        padding-top: 160px;
+        padding-bottom: 40px;
+    }
+
+    .envelope {
+        width: 240px;
+        height: 160px;
+    }
+
+    .envelope::before {
+        border-left-width: 120px;
+        border-right-width: 120px;
+        border-top-width: 85px;
+    }
+
+    .letter {
+        width: 210px;
+        min-height: 220px;
+        max-height: 55svh;
+        overflow-y: auto;
+        left: 15px;
+        bottom: 10px;
+        font-size: 12px;
+        padding: 15px;
+    }
+
+    .envelope.open .letter {
+        transform: translateY(-130px);
+        z-index: 6;
+    }
+}
